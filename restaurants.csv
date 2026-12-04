@@ -1,0 +1,47 @@
+restaurant_id,restaurant_name,cuisine,district,category
+1,Curry Haus 1,Burger,Mitte,Restaurant
+2,Pizza Express 2,Indian,Prenzlauer Berg,Restaurant
+3,Istanbul Grill 3,Asian,Kreuzberg,Restaurant
+4,Curry Haus 4,Burger,Steglitz,Restaurant
+5,Green Bowl 5,Pizza,Mitte,Restaurant
+6,Burger Hub 6,Turkish,Prenzlauer Berg,Restaurant
+7,Berlin Doner 7,Pizza,Lichtenberg,Restaurant
+8,Istanbul Grill 8,Healthy,Prenzlauer Berg,Restaurant
+9,Vegan Corner 9,Indian,Mitte,Restaurant
+10,Smash Burger 10,Asian,Schöneberg,Restaurant
+11,Trattoria Roma 11,Indian,Neukölln,Restaurant
+12,Istanbul Grill 12,Italian,Kreuzberg,Restaurant
+13,Burger Hub 13,Healthy,Kreuzberg,Restaurant
+14,Trattoria Roma 14,Italian,Steglitz,Restaurant
+15,Taj Palace 15,Pizza,Wedding,Restaurant
+16,Berlin Doner 16,Burger,Schöneberg,Restaurant
+17,Burger Hub 17,Indian,Steglitz,Restaurant
+18,Bella Pasta 18,Italian,Steglitz,Restaurant
+19,Istanbul Grill 19,Burger,Mitte,Restaurant
+20,Curry Haus 20,Turkish,Charlottenburg,Restaurant
+21,Burger Hub 21,Turkish,Kreuzberg,Restaurant
+22,Green Bowl 22,Indian,Wedding,Restaurant
+23,Curry Haus 23,Italian,Neukölln,Restaurant
+24,Trattoria Roma 24,Italian,Prenzlauer Berg,Restaurant
+25,Curry Haus 25,Indian,Kreuzberg,Restaurant
+26,Sushi Bar 26,Asian,Lichtenberg,Restaurant
+27,Pizza Express 27,Turkish,Neukölln,Restaurant
+28,Vegan Corner 28,Healthy,Charlottenburg,Restaurant
+29,Bella Pasta 29,Turkish,Friedrichshain,Restaurant
+30,Noodle House 30,Pizza,Prenzlauer Berg,Restaurant
+31,Noodle House 31,Pizza,Friedrichshain,Restaurant
+32,Green Bowl 32,Indian,Kreuzberg,Restaurant
+33,Istanbul Grill 33,Italian,Prenzlauer Berg,Restaurant
+34,Curry Haus 34,Vegan,Schöneberg,Restaurant
+35,Bella Pasta 35,Vegan,Neukölln,Restaurant
+36,Taj Palace 36,Asian,Prenzlauer Berg,Restaurant
+37,Pizza Express 37,Indian,Steglitz,Restaurant
+38,Green Bowl 38,Healthy,Friedrichshain,Restaurant
+39,Istanbul Grill 39,Asian,Lichtenberg,Restaurant
+40,Vegan Corner 40,Burger,Mitte,Restaurant
+41,Lieferando Express 1,Grocery,Kreuzberg,Grocery
+42,Lieferando Express 2,Grocery,Neukölln,Grocery
+43,Lieferando Express 3,Grocery,Neukölln,Grocery
+44,Lieferando Express 4,Grocery,Schöneberg,Grocery
+45,Lieferando Express 5,Grocery,Steglitz,Grocery
+46,Lieferando Express 6,Grocery,Kreuzberg,Grocery
